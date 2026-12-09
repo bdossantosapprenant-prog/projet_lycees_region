@@ -53,3 +53,11 @@ liste des colonnes utiles :
 
 - Dans le jeu de données fr-en-ips-lycees-ap2023.csv, aucune valeur n'est manquante pour les colonnes utiles.
 
+| Variable | Valeurs manquantes |
+|---|---:|
+| `uai` | 0 |
+| `nom_de_l_etablissement` | 0 |
+| `region_academique` | 0 |
+| `rentree_scolaire` | 0 |
+| `secteur` | 0 |
+| `ips_etab` | 0 |
