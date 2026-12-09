@@ -16,6 +16,7 @@ def analyse_besoin():
     print(
         f"Le taux de mentions moyen pour la région NOUVELLE-AQUITAINE tous secteurs confondus est de {etab_na['taux_men_total'].mean().round():.0f} %"
     )
+
     etab_na = etab_na[
         [
             "uai",
@@ -25,6 +26,7 @@ def analyse_besoin():
             "annee",
             "taux_men_total",
             "va_men_total",
+            "presents_total",
         ]
     ]
     print("Mon ancien lycée :")

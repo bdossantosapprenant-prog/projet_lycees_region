@@ -61,3 +61,18 @@ liste des colonnes utiles :
 | `rentree_scolaire` | 0 |
 | `secteur` | 0 |
 | `ips_etab` | 0 |
+
+## 4. Nettoyage
+
+
+## 5. Calcul
+
+| Secteur | Nombre d'établissements | Taux de mentions moyen (%) | IPS moyen | VA mentions moyenne |
+|---|---:|---:|---:|---:|
+| Privé sous contrat | 52 | 71,5 | 126,0 | +0,7 |
+| Public | 136 | 61,1 | 112,5 | -3,2 |
+
+### Corrélation entre le taux de mentions et l'IPS : 0.57
+
+## 6. Visualisation
+
