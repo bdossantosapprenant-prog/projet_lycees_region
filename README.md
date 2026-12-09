@@ -2,7 +2,7 @@
 ### Region Choisie : Nouvelle-Aquitaine
 
 #### De quels lycées parle-t-on ?
-- Les 188 lycées de la région Nouvelle-Aquitaine, bac 2025 : 136 privés sous contrat, 52 publics
+- Les 188 lycées de la région Nouvelle-Aquitaine, bac 2025 : 52 privés sous contrat, 136 publics
 - Sur représentation du nombre de lycées privés sous contrat dans la région Nouvelle-Aquitaine
 #### Mieux en quoi ?
 - Taux de réussite au bac, taux de mentions ou valeur ajoutée (écart entre le résultat observé et le résultat attendu compte tenu des élèves accueillis)
@@ -36,3 +36,20 @@ liste des colonnes utiles :
 - **'academie'**
 - **'uai'**
 - **'ips_voie_gt'**
+
+## 3. Extraction
+### Valeur NaN
+-   Dans le jeu de données fr-en-indicateurs-de-resultat-des-lycees-gt_v2.csv, certaines valeurs sont manquantes (NaN) pour les colonnes va_men_total. comme j'analyserai principalement le taux de mentions, je ne supprimerai pas ces lignes.
+
+| Colonne | Valeurs manquantes |
+|---|---:|
+| `uai` | 0 |
+| `libelle_uai` | 0 |
+| `libelle_region` | 0 |
+| `secteur` | 0 |
+| `annee` | 0 |
+| `taux_men_total` | 0 |
+| `va_men_total` | 7 |
+
+- Dans le jeu de données fr-en-ips-lycees-ap2023.csv, aucune valeur n'est manquante pour les colonnes utiles.
+
