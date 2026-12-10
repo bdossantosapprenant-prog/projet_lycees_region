@@ -114,3 +114,26 @@ def analyse_tranche(df):
     plt.xticks(rotation=0)
     plt.savefig("fig/tranches-ips.png")
     # plt.show()
+
+
+def calcul_tr_tranche_moyen(df):
+    """
+    Calcul du taux de réussite pour la tranche de de 110 à 140
+    """
+    df_tranche = df[(df["ips_etab"] >= 110) & (df["ips_etab"] <= 140)]
+    tr_tranche_privee = df_tranche[df_tranche["secteur"] == "privé sous contrat"][
+        "taux_men_total"
+    ].mean()
+    tr_tranche_public = df_tranche[df_tranche["secteur"] == "public"][
+        "taux_men_total"
+    ].mean()
+    print(
+        f"\nTaux de mentions moyen dans le secteur 'privé sous contrat' pour la tranche d'IPS 110 à 140 : {tr_tranche_privee:.1f} %"
+    )
+    print(
+        f"\nTaux de mentions moyen dans le secteur 'public' pour la tranche d'IPS 110 à 140 : {tr_tranche_public:.1f} %"
+    )
+
+    print(
+        f"\nÉcart entre les deux secteurs pour la tranche d'IPS 110 à 140 : {tr_tranche_privee - tr_tranche_public:.1f} points"
+    )

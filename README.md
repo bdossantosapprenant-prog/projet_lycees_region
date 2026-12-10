@@ -85,3 +85,5 @@ liste des colonnes utiles :
 ![tranches](fig/tranches-ips.png "Taux de mentions moyen par tranche d'IPS")
 
 
+Au bac 2025, dans les 188 lycées de la région Nouvelle-Aquitaine, le taux de mentions moyen est de 71.5 % dans les lycées privés sous contrat et de 61.1 % dans les lycées publics ; à IPS comparable (110 à 140), l'écart entre les deux secteurs est de moins de 7 points ; la valeur ajoutée est légèrement positive pour le privé et negative pour le public (0.7 et -3.2 points).
+
