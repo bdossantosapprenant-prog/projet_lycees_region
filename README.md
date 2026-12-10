@@ -81,3 +81,7 @@ liste des colonnes utiles :
 ![mentions moyen](fig/secteur_taux_men.png "Taux de mentions moyen par secteur")
 
 ![corrélation](fig/corel_taux_men_ips.png "Corrélation entre le taux de mentions et l'IPS")
+
+![tranches](fig/tranches-ips.png "Taux de mentions moyen par tranche d'IPS")
+
+

@@ -1,4 +1,5 @@
 import matplotlib.pyplot as plt
+import pandas as pd
 
 
 def analyse_secteur(df):
@@ -84,3 +85,32 @@ def analyse_secteur(df):
     # calcul de la corrélation entre le taux de mentions et l'IPS
     corr = df["taux_men_total"].corr(df["ips_etab"])
     print(f"\nCorrélation entre le taux de mentions et l'IPS : {corr:.2f}")
+
+
+def analyse_tranche(df):
+    """
+    Analyse par tranche d'IPS
+    """
+
+    # Une couleur par secteur, la même dans les deux graphes
+    couleurs = {"public": "tab:blue", "privé sous contrat": "tab:orange"}
+
+    # 2. Taux de mentions moyen par tranche d'IPS et par secteur
+    bornes = [0, 110, 125, 140, 200]
+    noms = ["moins de 110", "110 à 125", "125 à 140", "plus de 140"]
+    df["tranche"] = pd.cut(df["ips_etab"], bins=bornes, labels=noms)
+
+    moyennes = df.groupby(["tranche", "secteur"], observed=False)[
+        "taux_men_total"
+    ].mean()
+    tableau = moyennes.unstack()
+    print(tableau.round(1))
+    print(df.groupby(["tranche", "secteur"], observed=False).size().unstack())
+
+    tableau.plot(kind="bar")
+    plt.xlabel("Tranche d'IPS")
+    plt.ylabel("Taux de mentions moyen, en %")
+    plt.title("Taux de mentions moyen par tranche d'IPS")
+    plt.xticks(rotation=0)
+    plt.savefig("fig/tranches-ips.png")
+    # plt.show()
