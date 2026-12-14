@@ -64,6 +64,37 @@ liste des colonnes utiles :
 
 ## 4. Nettoyage
 
+le netoyage a ete fait sur les collonnes principalement utilisées pour l'analyse : uai, secteur, libelle_region, taux_men_total, va_men_total, ips_voie_gt
+
+Dans le module **besoin.py**
+
+```python 
+etab_na = etab_na[
+        [
+            "uai",
+            "libelle_uai",
+            "libelle_region",
+            "secteur",
+            "annee",
+            "taux_men_total",
+            "va_men_total",
+            "presents_total",
+        ]
+    ]
+```
+```python
+ips_na = ips_na[
+        [
+            "uai",
+            "nom_de_l_etablissement",
+            "region_academique",
+            "rentree_scolaire",
+            "secteur",
+            "ips_etab",
+        ]
+    ]
+```
+
 
 ## 5. Calcul
 
