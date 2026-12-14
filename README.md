@@ -64,7 +64,7 @@ liste des colonnes utiles :
 
 ## 4. Nettoyage
 
-le netoyage a ete fait sur les collonnes principalement utilisées pour l'analyse : uai, secteur, libelle_region, taux_men_total, va_men_total, ips_voie_gt
+Le netoyage a été fait sur les collonnes principalement utilisées pour l'analyse
 
 Dans le module **besoin.py**
 
