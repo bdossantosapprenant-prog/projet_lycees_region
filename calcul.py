@@ -92,9 +92,6 @@ def analyse_tranche(df):
     Analyse par tranche d'IPS
     """
 
-    # Une couleur par secteur, la même dans les deux graphes
-    couleurs = {"public": "tab:blue", "privé sous contrat": "tab:orange"}
-
     # 2. Taux de mentions moyen par tranche d'IPS et par secteur
     bornes = [0, 110, 125, 140, 200]
     noms = ["moins de 110", "110 à 125", "125 à 140", "plus de 140"]
